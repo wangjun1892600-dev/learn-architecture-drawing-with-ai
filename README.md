@@ -86,6 +86,7 @@ Include: user, load balancer, API server, Redis cache, PostgreSQL database, and 
 **Mermaid** | Code-based | ⭐⭐ Low | ✅ Excellent | Docs, GitHub, code reviews
 **Excalidraw** | Hand-drawn | ⭐ Very Low | ✅ Good | Whiteboard sessions, rough designs
 **Draw.io** | Professional | ⭐⭐⭐ Medium | ✅ Good | Enterprise, presentations
+**TopoAI** | AI-assisted | ⭐ Low | ✅ Excellent | Editable network topology and cloud architecture first drafts
 **PlantUML** | Code-based | ⭐⭐⭐ Medium | ✅ Good | UML purists, Java ecosystem
 **Lucidchart** | Professional | ⭐⭐ Low | ✅ Good | Team collaboration (paid)
 
